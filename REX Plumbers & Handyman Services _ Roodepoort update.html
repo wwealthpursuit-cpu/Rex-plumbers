@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<!-- saved from url=(0051)file:///C:/Users/modie/Downloads/rex-rebuild_4.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REX Plumbers &amp; Handyman Services | Roodepoort</title>
+<meta name="description" content="REX Plumbers &amp; Handyman Services in Roodekrans, Roodepoort. Emergency plumbing, repairs, renovations and handyman services. Call 079 962 7110.">
+<link href="./REX Plumbers &amp; Handyman Services _ Roodepoort update_files/css2" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --red:#c0392b;
+  --red-dark:#9b2318;
+  --dark:#1a1a1a;
+  --white:#fff;
+  --off:#f5f5f5;
+  --text:#222;
+  --muted:#666;
+  --border:#e0e0e0;
+  --green:#16a34a;
+}
+html{scroll-behavior:smooth;}
+body{background:var(--white);color:var(--text);font-family:'Barlow',sans-serif;overflow-x:hidden;}
+
+/* TOPBAR */
+.topbar{background:var(--dark);padding:9px 60px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.topbar-left{display:flex;gap:24px;flex-wrap:wrap;}
+.topbar-left span{font-size:13px;color:rgba(255,255,255,0.55);}
+.topbar-right{display:flex;gap:10px;}
+.t-call{background:var(--red);color:#fff;padding:6px 18px;font-size:13px;font-weight:700;text-decoration:none;}
+.t-wa{background:#25d366;color:#fff;padding:6px 18px;font-size:13px;font-weight:700;text-decoration:none;}
+
+/* NAV */
+nav{background:#fff;border-bottom:4px solid var(--red);position:sticky;top:0;z-index:200;box-shadow:0 2px 16px rgba(0,0,0,0.1);padding:0 60px;}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;height:70px;}
+.nav-logo{display:flex;align-items:center;gap:10px;}
+.nav-logo img{height:50px;width:auto;object-fit:contain;}
+.nav-logo-sub{font-size:11px;color:var(--muted);font-weight:600;letter-spacing:0.08em;text-transform:uppercase;}
+.nav-links{display:flex;gap:28px;list-style:none;}
+.nav-links a{color:var(--text);text-decoration:none;font-size:14px;font-weight:600;transition:color 0.2s;}
+.nav-links a:hover{color:var(--red);}
+.nav-cta{background:var(--red);color:#fff;padding:10px 22px;font-size:14px;font-weight:700;text-decoration:none;}
+.nav-cta:hover{background:var(--red-dark);}
+
+/* HERO */
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1600&h=900&q=80&fit=crop');background-size:cover;background-position:center;filter:brightness(0.3);}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(120deg,rgba(26,26,26,0.92) 0%,rgba(192,57,43,0.25) 100%);}
+.hero-content{position:relative;z-index:2;padding:80px 60px;max-width:700px;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(192,57,43,0.2);border:1px solid rgba(192,57,43,0.45);padding:6px 16px;margin-bottom:22px;}
+.hero-dot{width:7px;height:7px;background:#4ade80;border-radius:50%;animation:blink 1.8s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:0.3;}}
+.hero-badge span{font-size:12px;font-weight:600;color:rgba(255,255,255,0.8);letter-spacing:0.1em;text-transform:uppercase;}
+h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(52px,7vw,84px);font-weight:800;color:#fff;line-height:0.92;text-transform:uppercase;margin-bottom:18px;}
+h1 em{font-style:normal;color:#f87171;display:block;}
+.hero-sub{font-size:16px;color:rgba(255,255,255,0.55);line-height:1.7;max-width:480px;margin-bottom:32px;}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px;}
+.btn-red{background:var(--red);color:#fff;padding:15px 32px;font-size:14px;font-weight:700;text-decoration:none;letter-spacing:0.05em;text-transform:uppercase;display:inline-flex;align-items:center;gap:8px;transition:all 0.2s;}
+.btn-red:hover{background:var(--red-dark);transform:translateY(-2px);}
+.btn-outline{background:transparent;border:2px solid rgba(255,255,255,0.3);color:#fff;padding:13px 28px;font-size:14px;font-weight:600;text-decoration:none;transition:all 0.2s;}
+.btn-outline:hover{border-color:#fff;}
+.hero-stats{display:flex;gap:32px;flex-wrap:wrap;}
+.stat{display:flex;flex-direction:column;}
+.stat-n{font-family:'Barlow Condensed',sans-serif;font-size:32px;font-weight:800;color:#f87171;line-height:1;}
+.stat-l{font-size:12px;color:rgba(255,255,255,0.4);letter-spacing:0.06em;text-transform:uppercase;margin-top:2px;}
+
+/* TRUST */
+.trust{background:var(--red);padding:16px 60px;display:flex;justify-content:center;gap:40px;flex-wrap:wrap;}
+.trust-item{display:flex;align-items:center;gap:8px;color:#fff;font-size:13px;font-weight:700;}
+
+/* SERVICES */
+.services{padding:90px 60px;background:var(--off);}
+.sec-label{font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--red);margin-bottom:10px;}
+h2{font-family:'Barlow Condensed',sans-serif;font-size:clamp(34px,4vw,52px);font-weight:800;text-transform:uppercase;line-height:1;margin-bottom:14px;}
+h2 em{font-style:normal;color:var(--red);}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border:1px solid var(--border);}
+.svc{background:#fff;overflow:hidden;border-right:1px solid var(--border);border-bottom:1px solid var(--border);transition:all 0.3s;}
+.svc:nth-child(3n){border-right:none;}
+.svc:nth-child(4),.svc:nth-child(5),.svc:nth-child(6){border-bottom:none;}
+.svc:hover{box-shadow:0 0 0 3px var(--red) inset;}
+.svc img{width:100%;height:200px;object-fit:cover;display:block;transition:transform 0.4s;}
+.svc:hover img{transform:scale(1.04);}
+.svc-body{padding:26px;}
+.svc-tag{font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--red);margin-bottom:6px;}
+.svc-title{font-family:'Barlow Condensed',sans-serif;font-size:21px;font-weight:700;text-transform:uppercase;margin-bottom:8px;}
+.svc-desc{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:12px;}
+.svc-price{font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:700;color:var(--red);}
+
+/* WHY */
+.why{padding:90px 60px;background:#fff;}
+.why-inner{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;}
+.why-list{display:flex;flex-direction:column;gap:18px;margin-top:28px;}
+.why-item{display:flex;gap:14px;}
+.why-num{font-family:'Barlow Condensed',sans-serif;font-size:30px;font-weight:800;color:var(--red);min-width:36px;line-height:1;}
+.why-item-title{font-size:15px;font-weight:700;margin-bottom:3px;}
+.why-item-desc{font-size:13px;color:var(--muted);line-height:1.6;}
+.why-img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;}
+
+/* AREAS */
+.areas{background:var(--dark);padding:72px 60px;text-align:center;}
+.areas h2{color:#fff;margin-bottom:10px;}
+.areas p{font-size:15px;color:rgba(255,255,255,0.4);max-width:480px;margin:0 auto 36px;line-height:1.7;}
+.areas-wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;}
+.area-pill{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);color:rgba(255,255,255,0.65);padding:9px 20px;font-size:14px;font-weight:600;transition:all 0.2s;}
+.area-pill:hover{background:var(--red);border-color:var(--red);color:#fff;}
+
+/* HOURS */
+.hours{padding:90px 60px;background:var(--off);}
+.hours-inner{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;}
+.hours-content p{font-size:15px;color:var(--muted);line-height:1.7;margin:14px 0 28px;}
+.hours-table{background:#fff;border:1px solid var(--border);overflow:hidden;}
+.hours-head{background:var(--dark);padding:16px 24px;}
+.hours-head h3{font-family:'Barlow Condensed',sans-serif;font-size:19px;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:0.05em;}
+.hours-row{display:flex;justify-content:space-between;align-items:center;padding:13px 24px;border-bottom:1px solid var(--border);}
+.hours-row:last-child{border-bottom:none;}
+.hours-day{font-size:14px;font-weight:600;}
+.hours-time{font-size:14px;font-weight:700;color:var(--red);}
+.hours-closed{color:var(--muted);font-weight:500;}
+
+/* REVIEWS */
+.reviews{padding:90px 60px;background:var(--dark);}
+.reviews-header{text-align:center;margin-bottom:56px;}
+.reviews-header h2{color:#fff;margin-bottom:14px;}
+.stars-lg{font-size:26px;color:#f5c542;letter-spacing:3px;}
+.reviews-rating{font-family:'Barlow Condensed',sans-serif;font-size:34px;font-weight:800;color:#fff;margin-left:12px;vertical-align:middle;}
+.reviews-count{font-size:13px;color:rgba(255,255,255,0.35);margin-top:6px;}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.review-card{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);padding:26px;transition:background 0.2s;}
+.review-card:hover{background:rgba(255,255,255,0.08);}
+.review-stars{color:#f5c542;font-size:13px;letter-spacing:3px;margin-bottom:12px;}
+.review-text{font-size:13px;color:rgba(255,255,255,0.65);line-height:1.7;margin-bottom:18px;font-style:italic;}
+.reviewer{display:flex;align-items:center;gap:10px;}
+.reviewer-av{width:34px;height:34px;background:var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:13px;flex-shrink:0;}
+.reviewer-name{font-size:13px;font-weight:700;color:#fff;}
+.reviewer-meta{font-size:11px;color:rgba(255,255,255,0.3);margin-top:1px;}
+.review-cta{text-align:center;margin-top:40px;}
+.review-cta a{background:var(--red);color:#fff;padding:13px 32px;font-size:13px;font-weight:700;text-decoration:none;letter-spacing:0.06em;text-transform:uppercase;display:inline-block;transition:opacity 0.2s;}
+.review-cta a:hover{opacity:0.85;}
+.review-cta p{font-size:12px;color:rgba(255,255,255,0.25);margin-top:10px;}
+
+/* CONTACT */
+.contact{padding:90px 60px;background:#fff;}
+.contact h2{margin-bottom:14px;}
+.contact > p{font-size:15px;color:var(--muted);line-height:1.7;max-width:600px;margin-bottom:48px;}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;}
+.contact-left{display:flex;flex-direction:column;gap:20px;background:var(--off);padding:40px;border-right:1px solid var(--border);}
+.contact-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.contact-btns a{padding:14px 16px;text-decoration:none;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px;letter-spacing:0.04em;transition:opacity 0.2s;}
+.contact-btns a:hover{opacity:0.85;}
+.btn-phone{background:var(--red);color:#fff;}
+.btn-whatsapp{background:#25d366;color:#fff;}
+.info-box{background:var(--off);border:1px solid var(--border);border-left:4px solid var(--red);padding:20px 22px;}
+.info-box-title{font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--red);margin-bottom:12px;}
+.info-row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border);font-size:14px;}
+.info-row:last-child{border-bottom:none;}
+.info-row span:first-child{color:var(--muted);}
+.info-row span:last-child{font-weight:700;}
+.info-row span:last-child.free{color:var(--green);}
+.map-label{font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--red);margin-bottom:8px;}
+.map-wrap{border:1px solid var(--border);overflow:hidden;}
+.map-wrap iframe{width:100%;height:200px;border:0;display:block;}
+.map-addr{padding:10px 14px;background:var(--off);font-size:12px;color:var(--muted);}
+.contact-form{background:#fff;padding:40px;border-left:none;}
+.form-title{font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:800;text-transform:uppercase;margin-bottom:4px;}
+.form-sub{font-size:13px;color:var(--muted);margin-bottom:24px;}
+.fg{margin-bottom:14px;}
+.fg label{display:block;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--text);margin-bottom:5px;}
+.fg input,.fg select,.fg textarea{width:100%;padding:12px 14px;border:1.5px solid var(--border);background:#fff;font-family:'Barlow',sans-serif;font-size:14px;color:var(--text);outline:none;transition:border 0.2s;-webkit-appearance:none;}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--red);}
+.fg textarea{resize:vertical;}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.sub-btn{width:100%;background:var(--red);color:#fff;padding:14px;font-family:'Barlow',sans-serif;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;border:none;cursor:pointer;transition:all 0.2s;margin-top:4px;}
+.sub-btn:hover{background:var(--red-dark);}
+.form-note{font-size:11px;color:var(--muted);text-align:center;margin-top:10px;}
+.ferr{display:none;background:#fff5f5;border:1px solid #fca5a5;padding:9px 14px;font-size:13px;color:#b91c1c;margin-bottom:10px;}
+.success-box{display:none;background:#f0fdf4;border:1px solid #86efac;padding:28px;text-align:center;}
+.success-box.show{display:block;}
+.success-box h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;text-transform:uppercase;color:var(--green);margin-bottom:8px;}
+.success-box p{font-size:14px;color:#166534;line-height:1.6;}
+
+/* FOOTER */
+footer{background:#fff;padding:32px 60px;border-top:4px solid var(--red);display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;}
+.footer-logo img{height:40px;width:auto;object-fit:contain;}
+.footer-copy{font-size:12px;color:var(--muted);}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.7s,transform 0.7s;}
+.reveal.visible{opacity:1;transform:none;}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .topbar,.nav,.trust,.services,.why,.areas,.hours,.reviews,.contact,footer{padding-left:20px;padding-right:20px;}
+  .nav-links{display:none;}
+  .hero-content{padding:60px 20px;}
+  .svc-grid{grid-template-columns:1fr 1fr;}
+  .svc:nth-child(3n){border-right:1px solid var(--border);}
+  .svc:nth-child(2n){border-right:none;}
+  .svc:nth-child(4){border-bottom:1px solid var(--border);}
+  .why-inner,.hours-inner{grid-template-columns:1fr;gap:36px;}
+  .reviews-grid{grid-template-columns:1fr;}
+  .contact-grid{grid-template-columns:1fr;} .contact-left{padding:28px;border-right:none;border-bottom:1px solid var(--border);} .contact-form{padding:28px;}
+  .trust{padding:14px 20px;gap:16px;}
+  footer{flex-direction:column;text-align:center;}
+}
+@media(max-width:540px){
+  .svc-grid{grid-template-columns:1fr;}
+  .svc{border-right:none!important;}
+  .frow{grid-template-columns:1fr;}
+  .hero-btns,.hero-stats{flex-direction:column;}
+  .contact-btns{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-left">
+    <span>🕐 Mon–Sat: 08:00–17:00</span>
+    <span>📞 079 962 7110</span>
+  </div>
+  <div class="topbar-right">
+    <a href="tel:+27799627110" class="t-call">📞 Call</a>
+    <a href="https://wa.me/27799627110" class="t-wa">💬 WhatsApp</a>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <img src="data:image/png;base64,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" alt="Rex Plumbers">
+      <div class="nav-logo-sub">Roodepoort &amp; Surrounds</div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="file:///C:/Users/modie/Downloads/rex-rebuild_4.html#services">Services</a></li>
+      <li><a href="file:///C:/Users/modie/Downloads/rex-rebuild_4.html#why">Why Us</a></li>
+      <li><a href="file:///C:/Users/modie/Downloads/rex-rebuild_4.html#reviews">Reviews</a></li>
+      <li><a href="file:///C:/Users/modie/Downloads/rex-rebuild_4.html#contact">Contact</a></li>
+    </ul>
+    <a href="file:///C:/Users/modie/Downloads/rex-rebuild_4.html#contact" class="nav-cta">Get a Free Quote</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><div class="hero-dot"></div><span>Roodepoort &amp; Surrounds</span></div>
+    <h1>Your Local<br><em>Plumber &amp;</em>Handyman.</h1>
+    <p class="hero-sub">Professional plumbing, renovations, new installations and maintenance repairs — right on your doorstep in Roodekrans, Roodepoort.</p>
+    <div class="hero-btns">
+      <a href="file:///C:/Users/modie/Downloads/rex-rebuild_4.html#contact" class="btn-red">📋 Get a Free Quote</a>
+      <a href="tel:+27799627110" class="btn-outline">📞 079 962 7110</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-n">6</div><div class="stat-l">Days a week</div></div>
+      <div class="stat"><div class="stat-n">R350</div><div class="stat-l">Call-out rate</div></div>
+      <div class="stat"><div class="stat-n">FREE</div><div class="stat-l">Quotations</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="trust">
+  <div class="trust-item">✅ Emergency Plumbing</div>
+  <div class="trust-item">🔧 All Plumbing Work</div>
+  <div class="trust-item">🏠 Renovations</div>
+  <div class="trust-item">🛠️ Handyman Services</div>
+  <div class="trust-item">📋 Free Quotes</div>
+  <div class="trust-item">🕐 Mon–Sat 08:00–17:00</div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="reveal visible">
+    <div class="sec-label">What We Do</div>
+    <h2>Our <em>Services</em></h2>
+    <p style="font-size:15px;color:var(--muted);max-width:540px;line-height:1.7;">We cater for all your plumbing requirements — from emergency call-outs to full renovations. Quality workmanship across Roodepoort and Johannesburg.</p>
+  </div>
+  <div class="svc-grid reveal visible">
+    <div class="svc">
+      <img src="./REX Plumbers &amp; Handyman Services _ Roodepoort update_files/photo-1558618666-fcd25c85cd64" alt="Emergency Plumbing">
+      <div class="svc-body">
+        <div class="svc-tag">Emergency · Leaks · Blocked Pipes</div>
+        <div class="svc-title">Plumbing Emergencies &amp; Repairs</div>
+        <p class="svc-desc">Burst pipes, blocked drains, leaking taps — we attend quickly and get it sorted properly.</p>
+        <div class="svc-price">From R350 per call-out</div>
+      </div>
+    </div>
+    <div class="svc">
+      <img src="./REX Plumbers &amp; Handyman Services _ Roodepoort update_files/photo-1621905251189-08b45d6a269e" alt="Handyman">
+      <div class="svc-body">
+        <div class="svc-tag">Maintenance · Electrical · Carpentry</div>
+        <div class="svc-title">Handyman &amp; Maintenance</div>
+        <p class="svc-desc">Handyman services at reasonable rates — electrical, carpentry, steel work and general repairs.</p>
+        <div class="svc-price">R350 per hour</div>
+      </div>
+    </div>
+    <div class="svc">
+      <img src="./REX Plumbers &amp; Handyman Services _ Roodepoort update_files/photo-1484154218962-a197022b5858" alt="Renovations">
+      <div class="svc-body">
+        <div class="svc-tag">Building · Renovations · New Work</div>
+        <div class="svc-title">Renovations &amp; New Installations</div>
+        <p class="svc-desc">Bathroom and kitchen renovations, new pipework and building work done with care.</p>
+        <div class="svc-price">Free quotation</div>
+      </div>
+    </div>
+    <div class="svc">
+      <img src="./REX Plumbers &amp; Handyman Services _ Roodepoort update_files/photo-1534237710431-e2fc698436d0" alt="Geyser">
+      <div class="svc-body">
+        <div class="svc-tag">Geysers · Hot Water</div>
+        <div class="svc-title">Geyser Repairs &amp; Replacements</div>
+        <p class="svc-desc">No hot water? Leaking geyser? We repair and replace all brands, fast.</p>
+        <div class="svc-price">Free quotation</div>
+      </div>
+    </div>
+    <div class="svc">
+      <img src="./REX Plumbers &amp; Handyman Services _ Roodepoort update_files/photo-1581244277943-fe4a9c777189" alt="New Installations">
+      <div class="svc-body">
+        <div class="svc-tag">Bathrooms · Kitchens</div>
+        <div class="svc-title">New Plumbing Installations</div>
+        <p class="svc-desc">New pipework, fittings and full plumbing setups done right from day one.</p>
+        <div class="svc-price">Free quotation</div>
+      </div>
+    </div>
+    <div class="svc">
+      <img src="./REX Plumbers &amp; Handyman Services _ Roodepoort update_files/photo-1504307651254-35680f356dfd" alt="Maintenance">
+      <div class="svc-body">
+        <div class="svc-tag">Ongoing · Landlords · Business</div>
+        <div class="svc-title">Maintenance Contracts</div>
+        <p class="svc-desc">Ongoing maintenance packages for landlords and businesses. One call gets it all handled.</p>
+        <div class="svc-price">Contact for pricing</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="why">
+  <div class="why-inner">
+    <div class="reveal visible">
+      <div class="sec-label">Why Choose Rex</div>
+      <h2>Reliable. <em>Local.</em><br>Done Right.</h2>
+      <div class="why-list">
+        <div class="why-item"><div class="why-num">01</div><div><div class="why-item-title">Based in Roodekrans, Roodepoort</div><div class="why-item-desc">We're local — close by when you need us most.</div></div></div>
+        <div class="why-item"><div class="why-num">02</div><div><div class="why-item-title">All plumbing and handyman work</div><div class="why-item-desc">From a dripping tap to a full renovation — one call covers it all.</div></div></div>
+        <div class="why-item"><div class="why-num">03</div><div><div class="why-item-title">Quality workmanship guaranteed</div><div class="why-item-desc">We take pride in our work and won't leave until the job is done properly.</div></div></div>
+        <div class="why-item"><div class="why-num">04</div><div><div class="why-item-title">Honest, upfront pricing</div><div class="why-item-desc">Free quotes so you always know the cost before any work begins.</div></div></div>
+      </div>
+    </div>
+    <div class="reveal visible" style="position:relative;">
+      <img src="./REX Plumbers &amp; Handyman Services _ Roodepoort update_files/photo-1542621334-a254cf47733d" alt="Rex Plumbers at work" class="why-img">
+      <div style="position:absolute;bottom:0;left:0;background:var(--red);padding:20px 28px;display:flex;align-items:center;gap:14px;">
+        <div style="font-family:&#39;Barlow Condensed&#39;,sans-serif;font-size:52px;font-weight:800;color:#fff;line-height:1;">10+</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.8);line-height:1.5;">Years of experience<br>serving Roodepoort</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section class="areas" id="areas">
+  <div class="reveal visible">
+    <div class="sec-label" style="color:rgba(255,255,255,0.4);">Where We Work</div>
+    <h2 style="color:#fff;">Areas We <em style="color:#f87171;">Serve</em></h2>
+    <p>Based in Roodekrans — covering all surrounding suburbs across the West Rand and greater Johannesburg.</p>
+  </div>
+  <div class="areas-wrap reveal visible">
+    <div class="area-pill">Roodekrans</div>
+    <div class="area-pill">Wilropark</div>
+    <div class="area-pill">Roodepoort</div>
+    <div class="area-pill">Florida</div>
+    <div class="area-pill">Constantia Kloof</div>
+    <div class="area-pill">Witpoortjie</div>
+    <div class="area-pill">Honeydew</div>
+    <div class="area-pill">Ruimsig</div>
+    <div class="area-pill">Radiokop</div>
+    <div class="area-pill">Northgate</div>
+    <div class="area-pill">Weltevreden Park</div>
+    <div class="area-pill">Greater Johannesburg</div>
+  </div>
+</section>
+
+<!-- HOURS -->
+<section class="hours">
+  <div class="hours-inner">
+    <div class="reveal visible">
+      <div class="sec-label">Opening Hours</div>
+      <h2>When We're <em>Available</em></h2>
+      <p>Available Monday through Saturday. Call us directly for urgent plumbing issues and we'll respond as quickly as possible.</p>
+      <a href="file:///C:/Users/modie/Downloads/rex-rebuild_4.html#contact" class="btn-red" style="display:inline-flex;">📋 Book a Visit</a>
+    </div>
+    <div class="hours-table reveal visible">
+      <div class="hours-head"><h3>Trading Hours</h3></div>
+      <div class="hours-row"><div class="hours-day">Monday</div><div class="hours-time">08:00 – 17:00</div></div>
+      <div class="hours-row"><div class="hours-day">Tuesday</div><div class="hours-time">08:00 – 17:00</div></div>
+      <div class="hours-row"><div class="hours-day">Wednesday</div><div class="hours-time">08:00 – 17:00</div></div>
+      <div class="hours-row"><div class="hours-day">Thursday</div><div class="hours-time">08:00 – 17:00</div></div>
+      <div class="hours-row"><div class="hours-day">Friday</div><div class="hours-time">08:00 – 17:00</div></div>
+      <div class="hours-row"><div class="hours-day">Saturday</div><div class="hours-time">08:00 – 17:00</div></div>
+      <div class="hours-row"><div class="hours-day">Sunday</div><div class="hours-time closed">Closed</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="reviews-header reveal visible">
+    <div class="sec-label" style="color:rgba(255,255,255,0.4);justify-content:center;display:flex;align-items:center;gap:10px;">What Our Customers Say</div>
+    <h2 style="color:#fff;text-align:center;">Real <em style="color:#f87171;">Reviews</em> From Real Customers</h2>
+    <div style="margin-top:12px;">
+      <span class="stars-lg">★★★★★</span>
+      <span class="reviews-rating">4.3</span>
+    </div>
+    <div class="reviews-count">Based on 31 Google Reviews</div>
+  </div>
+  <div class="reviews-grid reveal visible">
+    <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"AMAZING. George and Ivan are a real dream team, they went over and above to resolve a plumbing issue we had. I would give them 10 stars if I could."</p><div class="reviewer"><div class="reviewer-av">L</div><div><div class="reviewer-name">Liezl Pretorius</div><div class="reviewer-meta">Google Review · 2 years ago</div></div></div></div>
+    <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Ivan and George worked nonstop for more than 3 hours even in the dark to unblock my drain. Super helpful and friendly. I would never use anyone else."</p><div class="reviewer"><div class="reviewer-av">A</div><div><div class="reviewer-name">Annette Clark</div><div class="reviewer-meta">Local Guide · Google Review · 1 year ago</div></div></div></div>
+    <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"I can highly recommend Rex. I've used them several times — always professional, always find solutions. George and Ivan, thank you!"</p><div class="reviewer"><div class="reviewer-av">T</div><div><div class="reviewer-name">Tanja Keyter</div><div class="reviewer-meta">Google Review · 3 years ago</div></div></div></div>
+    <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Amazing and honest service from Ivan and George. Came out on Saturday and quickly assisted with a roof leak. Provided lots of laughs too."</p><div class="reviewer"><div class="reviewer-av">J</div><div><div class="reviewer-name">Jessica Opperman</div><div class="reviewer-meta">Local Guide · Google Review · 1 year ago</div></div></div></div>
+    <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Ivan and George work very well together. Kind and considerate. Will definitely call them out for anything I need. Definitely worth recommending."</p><div class="reviewer"><div class="reviewer-av">T</div><div><div class="reviewer-name">Tanya Jansen</div><div class="reviewer-meta">Google Review · 2 years ago</div></div></div></div>
+    <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Very quick and professional work. Can definitely recommend them."</p><div class="reviewer"><div class="reviewer-av">J</div><div><div class="reviewer-name">Johan Niemand</div><div class="reviewer-meta">Local Guide · 113 reviews · Google</div></div></div></div>
+  </div>
+  <div class="review-cta reveal visible">
+    <a href="https://g.page/r/CbqqOgmbmmxxEAI/review" target="_blank">⭐ Leave Us a Google Review</a>
+    <p>Your review helps us reach more customers in Roodepoort</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="sec-label reveal visible">Get In Touch</div>
+  <h2 class="reveal visible">Request a <em>Free Quote</em></h2>
+  <p class="reveal visible">Fill in the form and we'll call you back to confirm your booking. Or reach us directly below.</p>
+  <div class="contact-grid">
+    <div class="contact-left reveal visible">
+      <div class="contact-btns">
+        <a href="tel:+27799627110" class="btn-phone">📞 Call Now</a>
+        <a href="https://wa.me/27799627110" target="_blank" class="btn-whatsapp">💬 WhatsApp</a>
+      </div>
+      <div class="info-box">
+        <div class="info-box-title">Pricing &amp; Hours</div>
+        <div class="info-row"><span>Call-out rate</span><span>R350</span></div>
+        <div class="info-row"><span>Hourly rate</span><span>R350/hr</span></div>
+        <div class="info-row"><span>Quotations</span><span class="free">Free</span></div>
+        <div class="info-row"><span>Trading hours</span><span>Mon–Sat 08:00–17:00</span></div>
+      </div>
+      <div>
+        <div class="map-label">Our Location</div>
+        <div class="map-wrap">
+          <iframe src="./REX Plumbers &amp; Handyman Services _ Roodepoort update_files/embed.html" allowfullscreen="" loading="lazy"></iframe>
+          <div class="map-addr">📍 17 Frangipani Ave, Roodekrans, Wilropark, Roodepoort 1724</div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form reveal visible">
+      <div class="form-title">Request a Quote</div>
+      <div class="form-sub">We'll call you back to confirm and discuss your job.</div>
+      <div id="qForm">
+        <div class="frow">
+          <div class="fg"><label>Full Name *</label><input type="text" id="fn" placeholder="Your name"></div>
+          <div class="fg"><label>Phone Number *</label><input type="tel" id="fp" placeholder="Your number"></div>
+        </div>
+        <div class="fg"><label>Your Address *</label><input type="text" id="fa" placeholder="Street &amp; suburb, Roodepoort"></div>
+        <div class="fg"><label>Service Needed *</label><select id="fs"><option value="">Select a service...</option><option>Emergency Plumbing Repair</option><option>Blocked Drain or Toilet</option><option>Geyser Repair or Replacement</option><option>New Plumbing Installation</option><option>Bathroom or Kitchen Renovation</option><option>Handyman Services</option><option>Maintenance Contract</option><option>Other</option></select></div>
+        <div class="fg"><label>Tell Us More (optional)</label><textarea id="fd" rows="3" placeholder="Describe what needs to be done..."></textarea></div>
+        <div class="ferr" id="ferr"></div>
+        <button class="sub-btn" onclick="submitForm()">📋 Submit Quote Request</button>
+        <p class="form-note">🔒 Your details are safe. We only contact you about your enquiry.</p>
+      </div>
+      <div class="success-box" id="sBox">
+        <h3>✅ Request Received!</h3>
+        <p>Thanks for reaching out to Rex. We'll call you shortly to confirm your booking.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo"><img src="data:image/png;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCABlAbADASIAAhEBAxEB/8QAHAABAAIDAQEBAAAAAAAAAAAAAAYHAQUIBAMC/8QAWRAAAQMDAgMDBgcJCwURAAAAAQIDBAAFEQYHEiExE0FRCBQiYXGBFTJCUpGh0RcYM5OUsbPB4RYjJVNicnWCkrLSJCY0hKInNTY3Q0RFVFVkc3SDo8Pi8P/EABsBAQACAwEBAAAAAAAAAAAAAAADBAECBQYH/8QAMhEAAQQBAgQEBQQBBQAAAAAAAQACAwQRBSEGEjFBEyJRcRRhkaHRMkKB8LEjYpLB4f/aAAwDAQACEQMRAD8A7LpSlESlKURKUrBNEWaV8XJUdpYQ5IaQo9ApYBr6hWR160RZpQUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUpSiJTIrQ6v1dYtJMsSdQSnIMR5XAJKmVqaQrwWpIIR7VYHrr7wtS6fm2hV3h3u3v29A4lyUSEltI9as4HvrPK7GcLGRnC2+R40yK5g8obdyb8OWaRt1e3CxbC4qXOjp4mHHF4SGTxDhWMJJOM9RggivPo3yjdSTWhb7yjS8GQAVG4zHXWWCBjlwJCjxew1dbp07oxIBt91UN6Fsnhk7rqfNabXD64+j7xIavDVmW3BeUm4OJCkxCEHDpB5EJ68/Cqv0rqvUmtZLjNk3T0aFoTxKYg25TjqR3n99Xkj18NVfqbdqJKlSbRI3P1TcYbgWy85F05C80WOYIIcTxqQfUDkdK1ipvc7H5/C3kssa3JKqXXd1Vdr4JS9RytROBhLbk52MI6nFAnkAEpKgPnqHEfcK6j8lu8C6sXIMa7lX2PHZZbTbZcNMdyFgEAgAAcJAxlJIPDnOc1x+oekcHIzyPjU72t1ZE0jGnSkaq1DZJslaEFu1W6PJ7RtIJBUXxgYKjyBz491egvUg6uA3qPl+F5+jePxB5+hXemedZyKorRmqLzftJyNR2veGKuDCXwSlXiyNMqYVjOFhJR1B5Ecj3E1H7tv3PtMB9yDqfSGpX2hgNtQ5cZbhJwCjiBSrGcn0ugNedbTkc7lb1XoTZY1vM44XSuR40rgy97o7m6vu8cL1BL4kPpejwIKQy1xoPEkFKfSWMgclFQOK7A0ZuPpTUjDbUe8xm7kloKkQ38sutqxlXoLAOBz59K2s0Za4Bd3Uda7FZJ5OymeaVD2tytGytQM6ftd4au10dXwiPAHbFA6lS1J9FCQOeSR9OBUvT0qoWlvUK2HA9FmlKVhZSlKURKUpREpSlESlKURKUpREpSlESlKURKUpREpSlESlKURKUpREpSlESlKURKUpREpSlESlKURKUpREpSlESlKUReK+WuBebVItlyjpkRJDZbcbV3g/mPrrifdjarUWhZ8yU1GW5YTIy0+MLQpIOUlxA5HHgRXcprzXCHFuEN2HNjtSI7yChxtxIUlQPcQat1Lbq56ZB7KrZqicdcFcPq09qHXLr0d99v4dhxkLjxUcCGZrAGOJhKMI4k4HElIGcgjJzUTvmnXbTYrbdZC/TluvsrirBQ4hTRAPI9x4hhXtHUVbu6ezGstOXd2fop+eu1uvkxmIMtxLkbPTkCCD19IfTULTtDujc3jIlWW5SHlfGelvKWs+1Szk/TXoq9lmAecBv3XBs1nE7MJd9l6dBWy2W7dXTt707czLsrc1lS3SQl9pCsBxLiM8QxkhXLGOYyK9+8u3MK1bhOosk62xrK82mT278hKWY/EpQUgnPPh4c4GTgjAr4R/J93IewVWlhs/y5DYx9de9jybdfOYK0W5vn8p5Jx9GajM0bZOcSjphbiJ7o+QwnrlVnrZen16mmjS6XvghKgiOt3IU4AACvHcCckZ54xW9cslg1Bpmzu6YdbavDLa27vCkvpQ4pYI4FtcWApKhnoSQcZxU4+9p11/1q2fjj9lfF/wAmvXgAAVbXQOmHx+upnW4MANl3CgZTnDnF8WxW63i0TbtP7U6f07p+QxIkPTfOri4l1PC4oNY4lnOAASAkH8+apy+26wsy7XbbTcTLluISm4P5AjtvKVgIQv5XCPjK+Lk8icHE9f8AJ13EQDwwYjg8EyEfbXgkbD7ktJP8A8Y8EuoP66jrSxMG8oPVSWYpJDtEf76LyM7Y3FU69yFOPNWSycXnE5TRBdKR8VpPVRUeSR35B5ZrzS7VrTVlytOni2qS4lkJgwilCnYzXQdosDj58z6avZgYrcWvajdpUyPaUt32DGccCSBOdQwgfOICuHA69O6uodmNuIO31gMYliXdH1qXJmhBCnATyTk88AfT1qCxd8LckOPZWa9QSDla0tHdaryeNs/3A6bcXcozCb3JWrt1tqCghsE8KUnu5cz6/YKtMUwKyK89JI6V5e7qV244xG0NalKUrRSJSlKIlKUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUpSiJSlKIvysgJyaqO5+UBoy33OXb3oN8W5FfWwtSIqSkqQopODxcxkGrbf8AwSvYa4R1Tn91d7/pOT+mXVC/ZfXaC3uvX8JaFX1eWRk5I5QDsui/vitE8v4Ov/5Gn/HXqheUHt8+4lD67vECuqnoCylPt4c1Umn7Lt7JskV+43qFGkrYSp1C5iQpKiOYxUCviLei8ymrQ8ZEJLhSy788eI9VU5L1iMAnC9DT4W0i9K+GPxAW9yMD09F3BBvlrn2QXmBKblwlNF1LjRyFJA7qrNPlD6AKUlLd8IPP/QT9tarYtmbA2zlRJCVIC0yHkJPyUqHL6wT765viK4YzKuHICAcePKpbN6RjWFo6qjofClO7PZjkcSIyACO/X8Lqb74bQOfwV8/ID9tbDTe9+i7/AH6JZoSLqiTLWUNl6IUIzgnmc8uQNUOm4bV9FM3fl/3RVTXamxaQ1BdPhTTbcwO211OS+gtkFSVAYB68s0is2HuA2+qhvaNpVaF73MlGAcEjbPZWTqveXS2l7w7a7tEvLb7eDlEMqQsHoUqBwRWx0HufpbWi5bdpfktOxUhbrcpotK4T8oZ6jl7q0+7egUal06ngCUzo6SWHD4/NJ8D9Vcru+f2uZLjJeeiv8C4sgIVwkoPJSD6jWbFuWvJ5hlqxovDtDWaZMLi2VvUHp7+y6dleUBoBiU7HSbs+G1lHaMwipC8HGUnPMeup1orVcDVdrRcoEaYwwskN+dNdmpYHeBnOPXXKG12lFahuPautkwo6glQHyldeH6CPdXV+lrc3arehTqkNJCQOfIJHTHqqanNLOC9wwFz+JdM0/TJBXrkuk7+g+XupDWs1ReYenrBNvdw7TzWGyp53s08SuEdcDvNer4Qgj/nkf8YPtqI74LQ5tHqRSFBQNvdwQc/Jq5I7lYSOy87UhE1iON3RxA+pUXPlD6C7mr5+QH7ax98NoIH8FfPyE/bXNVhMb4ct6ZpQIqpTaHis4SEFQCiT3DBPOrR1TA22j6YmSWLpa1S0sKLDUeRxuKcx6ICQT1OK5EV2xI0uGNl9E1HhjSaE8cLhI4u7jGB7q6dGbr6J1XNRCtl0U3MXnhjSmVMrVjw4hhXuJr2bh7g2HQrUNy9iYUy1KS15uz2h9EAnIz664wjB7zphyNxJkIcStlSPjJWDlJB8cirn8pSU7LsWmHH/AMJxO8Xt4U5qSPUHvhc/G4Ve5wdWrapBX5yWSZ9xgZVt6B3U0xrW5PwLOJ6XWGw4vziP2YIJxyyedTsc+dcoeTWSnWUzhPWMnP8Abrq1HxE+yrlOZ00Qe5eY4l0uLTL7q8ROAB1+YWi15qy16MsKrzdxIMYOpaww3xqyo4HKorpHebSGqNQR7JbkXRMl8KKC9FKEYSkqOST4Ctd5VJP3L/8AXmP71UXsoeHcq2kHB4Xv0SqgntPjnbGOhXW0nh2rc0ea7ITzN5semwBXXeo71CsOnpl8nFwxIbKnnezTxK4QMnA7zVeWvfnQ9yucW3MN3dL0p5DLZchlKeJSgBk55DJrebwn/ccv/P8A6Od/umuS9KctV2Yjr8IR/wBKmsW7b4ZGtb0K24c4dranSmnmJBZ0x7ZXYWv9fWLRMCJNvIlqalOFtvzdntDkDPMZ8Khv3w2gh/yV8/IT9tRnynMq0fp0kknzpXX/AMM1ScK3mTZJ85AJMRbXHz6JWSM/Tj6ait3pIpeVqv8AD3C1C/QbZsOIJJGx+eAu2dNahtuoLBGvlucUqJJZDyCsYUEnxHcR3iq5d8oPQSHVoCbyoJURxJgkg48OdVxtxrJVm2R1JH7XD0PjZjDPPL59H/aWr3CqyjQP83pFxVnDbzbCPWVBRP8Ad+uk2oOa1vINyMppnB9eSadtpxDWuDW/PP8AQutNB7r6X1pdHrdaE3BDzLXbK84j9mOHiCeRz1ya/GvN2dLaMvQtF4RclSS0l4ebxitPCSQOeevI1Rvk3qI1rLKeWYeP/cTX78pwn7pKDgf73tf3l1t8a/4bxe+VG3haodcOn5PIG5679ArQ++G0D/FXz8hP21lPlDaBJGW72nxJgKwPrqh9HTNEMwnEan7dMntPQLcdxwFGB80EDnmvDrKRph+c1+5hEksBH76p1tSAVZ6AKwenqqA35wzm2XSj4R0x9o1uWQY/d+36rsPRmstO6vgKm2C4plNpVwrSUlC21eCkqAIPuqL6u3o0hpjUMqx3Ju6mVFKQ4WYhWjmkKGDnwIqt/JihTI0ibcMFLEvgQgdyuDiyfrxUG33wd2b6f5bX6JFWJLr21xKBuVyKHC9SfWZaJeSxozkde233V1/fDaCzjsb5+Qn7aHyh9A4/BXz8gP21Q2nJuhGrW2i/NXLz0FXH2McrSRn0efsxUj03E221Deo9mtzVzMqSVBsOsFCThJUck+oGoW3LD8Y5d1btcPaVXL+ZkuG98be/suhNV7h2PTmkomp5rU12FKU2lCGGgpwcaeJOQSO4eNQseUXon/s7UH5Gn/HWo3+tyrZtJAh5JQ3NYQn2JQoCqS0ezaZF/aj3l5DENaF8Ti3AhIIGRkn11JZuSxyiNoG4UOh8N6fc0592Yu8pPT0GPuuhm/KJ0Oo4VCvyB4mED+ZRqTaM3b0Tquem3225OtTVc0R5TKmVL/m8Qwr2Amue9a2vQMGxuPWm+RZE847Jph/tCrmM5AHLlk5qOaEiTJerrYYaVFbMlt3jT8kJOSc+yo/j5mSBrgP4VxvCmmWqL7MLnN5c/q26LsXWWsNO6QtyJ9/uLcRtwkNpwVLdI7kpAJUfZVXyvKR0wh9SIum9QyWweThbZQFewKcz9IFQTykmbi/qe2z321qi+YBtlR5pSriJXjwPNOfHA8KgelL3bbO+6q6WL4UbXjHC4AtvGc4B5Kzy6kYxW1i+9spjbge6h0jhKpNpouS80jiP0tIV9W7yj9JvPpbm2S/wEHq8tltxI9yFlX0A1amlNTWPVFuTcLFcWZscnBUg80nwIPMH1GuR5dx25ukovuNXuy5GC2uMFoz4gtqV9dWxsJarPBuMyfpi+GfHfSlEloK+KoE8Kinqk44hzHPPqqWtame/ldgj1C52t6LQrVvFhD2O9HDb6q+aVhJ5Cs1014lKUpREpSlESlKURKUpRF+JH4FfsNcI6o/4VXr+k5X6Zdd3ujLZHiMVQ992Ztr92lygJazIfcfV6Y+MtRUccvE1ztQryThoYF7Lg7WqulSyusEjmAxgZVe2La9y7WeNcGZ5HnDSXMFkkDIzjNQS8QXbVdZNvdX+/RXVNkoPygeoNdl6AsCbLZGLeUZQw2G0cXM4AwKrrVu0FuuGoJlyAlKVKdLq+FYABPhyqrPppDGmMb9913NJ43DbMvxrsx/twN+v4W12nnOXLavzuWrtJa4bgccxzURxDPvxXK0VQTGaUU8WEJPD48q7B0BpNVi049ZkLdLBS4lBWQVJCuo+kmq+d2RtjKuyaEtaEDAJcHP6q2t1ZpWswM4Cr8P8Q6fp01rnJDXnLcDtv+VAEStp8elInj/U3v8ABU12r1ltzYbumHbJ84LuD7TYSqE9grJ4U8ykAc1da+52Wg/Ml/jf2V97ds7EiXCNLbRJC47yHkZXkZSoKHd6qxDDPG4ERgLW5qWk2onRvsyOB7HpnspNv3uY3pa0Js9mdbXfJqPR6ERWzy7Qjx+aO88+6uaLRaLhd1SFRkOSFtIU86tSsqV3kknqT9dXteNoY9wuMi4y3p8mXIWVuuLcGSe4dOQA5AdwFSfb/buLZG1NNtFIWriUpZyo+Az4D9ZraarPZk8+zVjS9f07RKJFXzSnqSMf3C55231fJ0XqNE4oW/AcUlEyOOZ4QfjpHzk5945V0rue2NcbSS49icZlichlTJChwqSHEKzz9QNQ7UGzNsdukiSy1ISl1ZVwoXhIye7lUw2r0m9pWG7bW35S4K1laGXlcQaJ68JxyB646Z9pqSpDNG0xSDylVOINW025LHeq7StIJBGxx+Fzqvae+gkGLG4v5yftq7b+1JieT1dYMpOFxrOpo8880oxVqm1QicllOa1+r7BGvGlp9lUFJZmMqaWUdQCOeKmZTbE13KckjuubZ4kmvTQmw0AMcDsFxTY4rc69QYL3F2cmQ2ySOo4lBOfrq3o+zMNxtLiFy8K9lbq37OQoN2jS2UyuOM+h5BUvIylQUM8vVV32hgswW23EjIHhVWppwwfGau9xHxk6WVh0+QgY327/AMqmtIbTRLbORIEdbjqDlK3TnB8QK03lTxBCt+m2B3LeH1JrooAA8gBUB3d0PF1i1CMkvf5IVFAbVjJUB1+irU1UCBzIh1XB0rXZBqkVu68uDc5+h6Bc47RartekdQyLhdkylMuMpQkR2u0VkKz0yKupPlEaFAAMS/dMf6F/9qjf3FoP8XL/ABg+yg2Wg5+JL/GfsqpAy5C0MDRheh1W7w7qdg2JnvyfQeikm7c9jX+yqrrYm31NqUiUht1HCvhQ5hWR7Ao+6uedF3kac1bbrw62txmM6oPoQMqKFIUg49Y4s+6ustAaXFm08i0EKLDSClHGcnBJP66g2r9mrXKmLkxWXGColRDR9Hn6jW9qrNI5srf1Dsq+g8Q0KcM1CbPhOJwe+DtutTupvFpa8beSrBYHJUubOa7BXHGW0lpB+MolQHPGQAM8yO7nVSbfW5+5awtaGUqw1JbfWccglCgo/mx76s1vZdkOArdlqHhgCrD0Ft3EsqgWo/Z5+Mo81H31H8NYsStfKMAK2zXdK0ihJXoEvc/PUdM7fZQzynElGkNOhQwRKX+jNQXZ62i7wtRW4pz28RKB/O9Ij6CAa6C3U0TE1dbIcaQXkpiLLiA2cZJGOdR7brbtrTVxeejJdAeSEr41Z6Zx+eppar32ufG3/i59LiGtX0M1Mnxc5H/LPVcwKU+027D7RSW1OJU633KUjiAz7OI1O71aTbtmYD608Lku4oeV7Chzh/2QD76srUGzNtk3eTKbTJ/f3lOEJWAElRJwOVSjUO3sa96Qj2iV2qER3UuoDZwfRSUgezBqtFp8rQ4OHbAXZv8AGNKZ9cx5ADg5+3oPuqb8nE/56S//ACn/AMia/flOf8ZCP6Pa/vKqzdv9tmdNXtU2KHgpxvs1casjHED4eqvTujtpE1NfhdnjILvYpZ4UKAGBk/rqX4SX4Tw8b5VRvEtEa+b2TycuOm+fZUToaboePb3UaoJRIDp4CGHXMowMfEBHXNebXkvRsgxU6TLrihxF9amHG0jpwgcYBJ69KtD7i8LvRL/t/srKNloWRluUf6/7Kr/BzlnJyD37rot4k0pts2vHf68u/L9FFfJsnzIeun4zanDCfiKW4jOUhxKkBKh3A4Uoev3Vpt9Tnda+HxW1+iRV/bf7fRrCvMdjsgrHEo81Kx4mtNr3aiDe9Syrw55yp2SUlYSsBIwkJHd6qnfTm+GEffK51Xiig3WpLpBawtx03J9VSOmpGgEWptOoHZbc8FXGG47qxjJ4eaUkdMd9SPTl92rs96j3SPMuCHo6iUK8yfPUFJ+R4E1KvuLQf4uUP/U/ZT7isH+Llfjf2VEytOzBEYyFPa1vSrRfz2ZMO6jtv26L37/Xq33/AGbtV1tjq3IsiY0tpS0FBIwvqDzHvqjdI2YX++NWwvlkuJUoK4eLoM9K6Rlbcsz9BRNMyC+IsRaVt8KvSPCFYBP9atTpHauPZdQMXKOiRxtcQHGrIIIx4eupp6ck0zXOG22VW0niWnpumS14nHny4t2+mVU2tNu5Om7Iq7GUHWkrShQKOE+kcA+vnj6a8+zlwkQ9e29hDyhFlLLb7XyVjhJB9oIrqPX2lYmpdKrtEhKghRQolHI5SQR9YqsrPtDGtt4izo3naHY7ocQorBGR48q1dQfHO10Q2Utfi6Czpcle+cvdkDbbpt916d5dd2qxyWbFc9Jyrkw7HS6l5LjYRzyMYVzyMd1VTAvG3t1uPYT7JMsjKkkpkuuhaOL5p4ckd/PpyrpDV+i4WprM1HuEZLq2x6J6KT7D+qqon7KRkuq7NyWgZ6DBqS1BM5+Q0OH3XO0PUtLhrcj5Hxv9QTj3wqr1qxpmNPZb03cDObUgqeUMlKDnkASBnv8AZW/2EXNjbjxZMMqS2WnESOHopBHLPj6XDUzibLxg4OMy3B4EhIqyNB6Ai2QDsIyWU5BV3lRHiagr0pfGDyOULsarxXROmuqRuMjiMZIx/KsSMorYQo9SK+or8tpCEBI6DpX6rur5alKUoiUpSiJSlKIlKUoiGsYrNKIsYxT3VmlEWPdTFZpRFjhHhWOEeFfqlEWMU6dBWaURYIpjmKzSiJXjvUhyJapcplrtnGWVuIbzjjIBIGfXXsqD74WO86i28nWyxu8MpZQpTfGUdsgKBUjPrHuPQ8jWkhLWkgbqxUjZLOxj3YBIyT0Cr/a7dbUuoNWwYM9EGTFloWp9uOwtCoKhySlSiSFZP56vbII5VyUrT+sUrbXpnTErT0xqKWpS480DzjpzSBjCu/OffXS23z0h3SVv87RJbkIaSlxEhXE4kgYPErJ4jy6551UpPkILX5916HiWpUY5s1UtAO3KCCR8zgke33ULm7iSLXvRM03dZsGJZWoaHELdwghwgHmon1nlWIm4r1w3qZ05a5sGdYnLd23aM4We24sEcQPcMcq02pdCrvu+suXebQmRZpENtLbjiUrTxpAHTqD154rzL0VK0lu+i56fseLW1aFdkGeBIckZJ4cZ5E4SM9K1Lpwfln+cKeOHS3Mx+/wvly83+cr07sbr3Wwa0+DrEyy/AtfZKu61N8WCtQ9AHPI8JHPxUPCt9vNri5WHRdovWmXI6lT5SEJU4jjSpCm1KGBkc8gVXum9q9UXy2z59wu0qBKubi1T444FJWSokAkg59xr4TtP61lbZwtMTbQ8qRZrulTSu0SeKPwqAPXuJxjwxUfPYPMcHfp8ldFTSA6AMe0mM4d/uyNzv1wfTspyxulJnbQ3i9RktRtR2lvglR3E5CHAoDix808/zd1eLXe4uqLfpbRsu0rhomXnCHy8zxIKyEYI8BlXrrW7x7e3ZTRv2lIylLucYRrrGSQO1HIhZyQMjAz39PXXn19prUUjRWhXLdaXJT1qUFvtcaU4UkIIBJPeU45Vl7p8OBzkD67/AIWKkGlOdFIOXD3OJBP6fL0Py5ui99y13ubo0Rbnqu32ibaHHktvLipWlSAfAqA5+HLB6cs1t7juPd9K65Q1qVTL2l7m0XbfNaZ4S3yyErwTk93vB8cRfVr24u4sKLp+fpqPZbcl5C3lB/tVL4enT6cY699THeXSc+47RR7RbYXnU2K6wpCeQKUg4Vgn+TkVn/Vw4sJ26ZUGKAfDHZYzmfkO5TsAcYdncAj/AB1Whhbj61n6V1Nq5DMaLbo7Cl2xpTOVY4gApZzz5d3jnwFSXZfcR/UmnrivUJZZuFtJcfKU8CSyU8SVY7uX5q+2prBKk7HT7RbYWZsiCEpaGASoY5eHdVZ6i0Rqlq12iXY2HWTcrW3bLwEkApCeEcR58+WRy7hWXGaNzSMnZYgZpl6GSNwbGS/yn0AA6+4z/KlO0+6F/wBV7gyoE1phFrcaceiIDXCsI7QBBKs8+WffWd0917rYdbGBZWWX7bay18LLLfEQVqHog55HGPea81q0xeNM7kKuMG1uuQ2bAhmJwlIC3U8wjry9p5VotMbV6pvdony593lwZN0cWufHHApLiionmSDnx5Go82fD5RnOSrTYtF+L8d3KI+VoA3O56nAycgfcqf7366uunNJWO7aZXHUq5TEtBTjfGFIU0tQxz8QmvIjdKTcNnrvfoqGo2oLSgNy47icpbcCwknHgeZHh07qgNz07rabttZtOTLQ6qRY72lQPaIOY3AsAjn0BVjHXGK3u823t5KDfNKR1LN0jCNdYqFBPaDAKXOZAzlI9fT11s6Sc8zmjbA2UUFPSmiOvI5uecnmzsQCMA/Itzj5q5dE3F676UtlxkpT28iK247gYBUUgnA9tVnuruJfLbr1Ok7TMttlQiMl9yfOb4wonolIyB9Pr8Odh7bMPRtEWuNIbU281GbQtJ6ghIBFVrvJaNQOayE6TpeDqmxLZAaYUlCHo6+XEQsgnu+vuxVifn8IYO+y5GlsqnUJBIAW+bGSB32xnY+x2W52u1fqeffJFovjlsusQNcbF0gKSElWR6CkBRIPM/RUCi7pa+nzbgiPe9KwURpjrCUTstqKUqIBHI55d9enafTF4Z3NTfothOnrclhTRih/tC5nvOOQHf7QMd9RdnS1+tl0uiZ+3EW8l6a6624/IQkpSpZIA5H2++qhdKWt69T6rvxQaaJ5c8p8rSB5dj36nlz64KneqdwdbWTb+zXNUmzPz591MbziOkrjqaKFkY6dCnma1913G3K00mLOuz+mrjGdeS15vEKi6vPhyGOnXn3V8NW6fvmoNr7DAi6WFtMG8cb0Jt5KktMFCwVA8uvF0HjX21ztI1ZLVarzo63PGcia0t9KXTlLeCScLV48PTnWXiY5Lc7YWtU6U0MZO1vM5z87A7dskHy+4yprZtdXdndx3S967D4PnxhItbiW+FQ5ZKFHPM8lf2fXWoue5OoJOq9Vt2UxTZrFEdSlamuJS5KEnvz8UEKz7B417d5tLXO7WGyai03HPwzaVhTaEkJKm1fGHPHQgHn6x314dB6In2/Z28RlRlLu9whvcaFEcRdWnoSep6DPiDUrvG5i3fA3z/wBLnMGm+A2wQOZ2GFvoQd3fyPuSss7tXCFs3b9SzozMu9TpLkVhtCSltawtYBIz0CU+8+2vKq9b0xLab8pFpnsp9NcFEdQVjwSodSP/ANmtfF26vV42OtltDYh3u1TXJTLbhHCVFa/RJGeoUDnxxXplaz3UlWMWGJo9i1zSgNGf5yCE+KgjhIGfar2GtMyH9eegxj1Vvwqe/wAK2M+d3NzHo3O2Plj03W03J3Kv8DS+mLnZmWLXIurympLU9vIYUEjko9wB7/CvLonV+vbnqeHFl3zSU+MpeXmYThU8UAHPCMd1eLdTS+qp2itKIdhqvsuDJU5M4whvtQUjqOQAJ5Yx0rxbcxZ9v1dAfO2ESzp4ihcxmUlSm0kc+QAyDyrbMnjb5xstRFRGneRrS/z9x6nHUg9Omy9E/c3U131Td4Vuvtk03Gt0pcZtuazxOPcKiOIlSgAOXd41ZW0Wpr5qC1PfugiRWpTDpQh+K4FtSEdy0kE476qbVNlv7GprkrUmg4Wp+0eUqLPYU2w4UfJSr0ck46nu9dSvyctO3qxuXd6bEECJNdDjUMOcaWAM8s955gf1RSB0vi+bON1pqkNA0S6INaQG4xg59cEHPvzBXPSlK6K8WlKUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUpSiJSlKIlKUoiUxSlEX4DaAchKQfHFfoJA6cqUoicIznHOscCeXIcqUoiBIHQYpwJ8BSlEQoSRgjI8KcCcYwMeGKUoiBtI6AD2CslIPXnSlEThGMd1Y4E4xgY9lKURCgHuH0VkJAGAMUpRFgtpJyUj6KcCcYwMeGKUoiyEgDA5VgoSRggEeBFKURYS2hPxUgeOBWS2g9Uj6KUoidmjGOEfRQoGMY5UpRE4E4xgUCABgClKIgQB0rBabKuIoTnxxSlEWSgEYIyKdmj5o+ilKIi20L+MkH2ispSlPJIAHqpSiLNKUoiUpSiJSlKIlKUoiUpSiL/2Q==" alt="Rex Plumbers"></div>
+  <div class="footer-copy">© 2025 Rex Plumbers &amp; Handyman Services · Roodepoort · 079 962 7110</div>
+</footer>
+
+<script>
+const reveals=document.querySelectorAll('.reveal');
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.08});
+reveals.forEach(r=>obs.observe(r));
+function submitForm(){
+  const n=document.getElementById('fn').value.trim();
+  const p=document.getElementById('fp').value.trim();
+  const a=document.getElementById('fa').value.trim();
+  const s=document.getElementById('fs').value;
+  const err=document.getElementById('ferr');
+  if(!n||!p||!a||!s){err.style.display='block';err.textContent='⚠️ Please fill in all required fields.';return;}
+  err.style.display='none';
+  document.getElementById('qForm').style.display='none';
+  document.getElementById('sBox').classList.add('show');
+  document.getElementById('sBox').scrollIntoView({behavior:'smooth',block:'center'});
+}
+</script>
+
+</body></html>
